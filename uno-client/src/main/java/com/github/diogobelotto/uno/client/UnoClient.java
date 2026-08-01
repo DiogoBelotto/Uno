@@ -1,6 +1,5 @@
 package com.github.diogobelotto.uno.client;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
 import com.github.diogobelotto.uno.model.CardColor;
 import com.github.diogobelotto.uno.protocol.ClientMessage;
 import com.github.diogobelotto.uno.protocol.JsonLineProtocol;

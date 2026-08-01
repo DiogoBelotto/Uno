@@ -4,7 +4,6 @@ import com.github.diogobelotto.uno.model.Card;
 import com.github.diogobelotto.uno.model.CardColor;
 import com.github.diogobelotto.uno.model.CardValue;
 import com.github.diogobelotto.uno.protocol.GameStatus;
-import com.github.diogobelotto.uno.protocol.GameView;
 import org.junit.jupiter.api.Test;
 
 import java.util.ArrayList;
